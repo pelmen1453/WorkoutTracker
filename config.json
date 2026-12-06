@@ -1,0 +1,6 @@
+{
+  "app": "WorkoutTracker",
+  "version": "0.1",
+  "units": "kg",
+  "default_rest_sec": 90
+}
